@@ -45,8 +45,8 @@ lake env lean Check.lean   # prints the axioms used by the main theorems
 | Proposition 5 (iv): underestimation when `T_eff>1` and α<1 | `underestimate_of_alpha_lt_one` | Prop5.lean |
 | Proposition 5 (iv): overestimation for every α>1 when `πVa(1-a)/8 ≤ 1` | `overestimate_of_alpha_gt_one` | Prop5.lean |
 | Proposition 5 (iv): overestimation when α is sufficiently close to one | `overestimate_near_alpha_one` | Prop5.lean |
-| Platt intercept formula in Section 8.5 | `platt_intercept` | Inversion.lean |
-| Inversion formula of route (L2) in Section 7.4 | `L2_inversion` | Inversion.lean |
+| Platt intercept formula in Appendix B | `platt_intercept` | Inversion.lean |
+| Inversion formula of route (L2) in Section VII-D | `L2_inversion` | Inversion.lean |
 | Numerical illustration for the configurations of Table 3 (`tab:ident`; V=3, a≈0.592): condition value 0.285, upper bound 1/a≈1.69, lower bound L≈0.50 | `numeric_condition`, `numeric_upper`, `numeric_lower` | Numerics.lean |
 
 ## Scope of the verification
@@ -56,4 +56,4 @@ Taken as premises (not formalized):
 - The probit approximation itself. In Proposition 1 the argument of σ in the calibration map is set to `(μ + A(θ̂-μ))/√(1+πτ²A/8)`, and in Proposition 5 the Platt slope is set to `a = β/√(1+πv²/8)`.
 - For Eqs. (6)(7) and the Gini–Frisch bound, centered random variables are treated as vectors in a real inner product space (variance = squared norm, covariance = inner product).
 
-Out of scope: Remark 4 (Reiersøl) and Schennach–Hu in Section 7.4 (theorems of others cited in the paper), the required sample sizes for L1 and L3 (numerical experiments), and the experimental results of Sections 5–8.
+Out of scope: Remark 4 (Reiersøl) and Schennach–Hu in Section VII-D (theorems of others cited in the paper), the required sample sizes for L1 and L3 (numerical experiments), and the experimental results of Sections V–VIII.
