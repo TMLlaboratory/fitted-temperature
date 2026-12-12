@@ -1,0 +1,3 @@
+set,n_obs,n_pairs,share_alpha_le_Teff,n_violations,median_excess_alpha_over_Teff,n_Teff_lt_1,n_Teff_lt_1_alpha_ge_1,share_a_le_beta_all,share_a_le_beta_Teff_gt_1,share_oracle_ge_L,median_L_over_oracle
+frozen,24600,25,0.9984146341463415,39,0.01060633810776146,6205,1,0.8532520325203252,0.8106550693123131,1.0,0.11252128720535032
+cnn,27600,30,1.0,0,,5052,0,0.9556521739130435,0.9575572112825971,1.0,0.01275136338871764

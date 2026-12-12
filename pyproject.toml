@@ -1,0 +1,21 @@
+[project]
+name = "fitted-temperature-supplement"
+version = "1.0.0"
+description = "Code supplement for 'What Does a Fitted Temperature Measure?'"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "pyarrow>=16",
+    "openpyxl>=3.1",
+    "matplotlib>=3.9",
+    "scikit-learn>=1.5",
+    "joblib>=1.4",
+    "galois>=0.4",
+    # Only needed to train models or to build the feature caches
+    # (extract_features.py, b0_realfeature, b1, b4, b7, b8, b14):
+    "torch>=2.3",
+    "torchvision>=0.18",
+    "tensorflow>=2.16",
+]

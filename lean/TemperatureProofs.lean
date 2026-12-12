@@ -1,0 +1,7 @@
+import TemperatureProofs.Defs
+import TemperatureProofs.Prop1
+import TemperatureProofs.Cor3
+import TemperatureProofs.Decomposition
+import TemperatureProofs.Prop5
+import TemperatureProofs.Inversion
+import TemperatureProofs.Numerics

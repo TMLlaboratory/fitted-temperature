@@ -1,0 +1,13 @@
+statistic,point,ci_lo_2.5,ci_hi_97.5,B,seed,unit
+share_alpha_le_Teff,0.9992528735632183,0.9980555288439833,0.9999432248296745,2000.0,20261127.0,"model pair (dataset, condition, seed), stratified by set"
+share_over_alpha_lt_095,0.0,0.0,0.0,2000.0,20261127.0,"model pair (dataset, condition, seed), stratified by set"
+spearman_idset_frozen,0.9149721329489968,0.7875615863570259,0.9610868027994237,2000.0,20261127.0,"model pair (dataset, condition, seed), stratified by set"
+spearman_idset_cnn,0.9761701370001262,0.9592377660002893,0.9849304292949453,2000.0,20261127.0,"model pair (dataset, condition, seed), stratified by set"
+n_obs_total,52200.0,,,,,
+n_pairs_frozen,25.0,,,,,
+n_pairs_cnn,30.0,,,,,
+n_pairs_with_violation_alpha_gt_Teff,5.0,,,,,
+n_obs_alpha_lt_095_with_estimator,31602.0,,,,,
+n_pairs_with_overestimate_alpha_lt_095,0.0,,,,,
+n_obs_spearman_frozen,18375.0,,,,,
+n_obs_spearman_cnn,22548.0,,,,,
