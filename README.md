@@ -37,7 +37,7 @@ There are two levels.
 ```
 python calibration/src/make_paper_figures_v3_5.py     # Figures 1-4 -> calibration/results/paper_figures/
 python calibration/src/b11_pair_regression.py        # Section VIII-A regression
-python calibration/src/b12_bound_checks.py           # Section VII-C bound checks, Table 6
+python calibration/src/b12_bound_checks.py           # Section VII-C bound checks; Table 6 (Section VIII-D)
 python calibration/src/b13_tnll_vs_platt.py          # temperature-only fit T vs 1/a
 python calibration/src/b15_pair_bootstrap.py         # model-pair bootstrap intervals
 python calibration/src/b7_column_anatomy.py --analyse
@@ -73,7 +73,7 @@ The saved results were produced with Python 3.13, numpy 2.4, pandas 3.0, scipy 1
 | Section VI: $T$ vs $1/a$ (ratio 1.00, agreement 92-97%); Section VII-C: $\alpha\le T$ | `b13_tnll_vs_platt.py` | `results/b13_tnll_vs_platt/` |
 | Table 3, Figure 2 (counterexample, factor 4.48) | `b2_identifiability_proof.py` | `results/b2_detect/b2_identifiability_proof.xlsx` |
 | Proposition 5 numerical check (curve, bounds) | `b9_identified_set_check.py` | (printed) |
-| Section VII-C: bounds on 52,200 column-epoch observations (99.9%, $L/\tau^2_{\rm oracle}$, $a\le\beta$); Table 6 | `b12_bound_checks.py` | `results/b12_bound_checks/` |
+| Section VII-C: bounds on 52,200 column-epoch observations (99.9%, $L/\tau^2_{\rm oracle}$, $a\le\beta$) | `b12_bound_checks.py` | `results/b12_bound_checks/` |
 | Sections VII-C and VIII-D: model-pair bootstrap intervals | `b15_pair_bootstrap.py` | `results/b15_pair_bootstrap/` |
 | Table 4 (L1): curvature, maximum curve differences, binned sample sizes | `l1_curvature_check.py` | (printed) |
 | Table 4 (L1, L3): Fisher-information sample sizes, skew-normal $\theta^*$ | `b6_shape_loophole.py` | `results/b6_shape/b6_shape_loophole.xlsx` |
